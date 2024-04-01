@@ -1,0 +1,1 @@
+https://github.com/xjasonlyu/avdc-api.wiki.git
